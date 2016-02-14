@@ -1,3 +1,5 @@
+# RePhone Smartstrap Wiki
+
 ## Getting Started
 
 Seeed have a [detailed assembly diagram](http://www.seeedstudio.com/wiki/Xadow_Pebble_Time_Adapter#Assembling_process) clearly detailing how to rivet each PCB to the included strap.  The NFC antenna appears to be slightly longer than its allocated holes, but fits comfortably regardless.  The battery PCB is installed connector-down in order for the rivets to attach, which implies that the 11-pin connector should be twisted before connecting.  
